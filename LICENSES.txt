@@ -1,0 +1,18 @@
+Zawiya Studio - third-party licenses
+====================================
+
+FONTS (public/fonts)
+All bundled fonts are open-source fonts distributed through Google Fonts / Fontsource
+under the SIL Open Font License 1.1 (OFL), which allows commercial use, including in
+designs you sell to clients. The fonts must not be sold on their own.
+Families: Cairo, Tajawal, Almarai, Amiri, Aref Ruqaa and the other families found in public/fonts.
+Full license text: https://openfontlicense.org/open-font-license-official-text/
+
+LIBRARIES
+express (MIT), archiver (MIT), playwright-core (Apache-2.0), ffmpeg-static (GPL-3.0 wrapper;
+the ffmpeg binary is downloaded at install time and used only as a separate program).
+
+BRAND LOGOS / TRADEMARKS
+Operator and service logos (Jawwal, Ooredoo, Zain, TikTok, etc.) are NOT included in the studio.
+Anything a client uploads is the client's responsibility. The studio only places the files
+that the user uploads.
